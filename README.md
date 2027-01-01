@@ -18,7 +18,7 @@ I work from a defined scope, agree acceptance criteria, preserve functioning fea
 
 ## Selected projects
 
-Gestionale Porto and Remember link to simulations with fictional data.
+[Browse all eight projects on Ninth Slate](https://ninthslate.it/en/products.html). Gestionale Porto and Remember include interactive simulations with fictional data. [Try shift planning](https://ninthslate.it/en/products.html#gestionale-porto) · [Try reminder timing](https://ninthslate.it/en/products.html#remember).
 
 | Project | Engineering focus | Evidence and status |
 | --- | --- | --- |
