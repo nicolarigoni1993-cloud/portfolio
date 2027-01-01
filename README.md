@@ -1,224 +1,47 @@
-# Nicola Rigoni — Full-Stack Developer Portfolio
+# Nicola Rigoni | Full-stack developer
 
-I'm Nicola Rigoni, a Full-Stack Developer and Computer Engineering student based in Italy.
+[Italiano](README.it.md) · [Engineering case studies](case-studies/README.md) · [GitHub profile](https://github.com/nicolarigoni1993-cloud) · [LinkedIn](https://www.linkedin.com/in/nicola-rigoni-b9443a367)
 
-I build, improve and debug web applications, internal business tools and digital products. My strongest stack is React, TypeScript, JavaScript, Supabase/PostgreSQL and Python/FastAPI, with practical experience in responsive UI, APIs, authentication, data flows, QA, Git/GitHub and security-minded development.
+I build and maintain web applications, internal tools and digital products. I am a Computer Engineering student based in Italy and the founder of Ninth Slate, an independent technology brand. My freelance focus is **100% remote** software development and maintenance.
 
-I am also building **Ninth Slate**, an independent technology studio and product brand for software, AI, security and interactive development.
+## How I can help
 
-This portfolio intentionally keeps independent product names and private repositories separated from my personal freelance identity. Public material focuses on capabilities, technologies and safe case-study summaries.
+| Need | My focus |
+| --- | --- |
+| Existing applications | Bug reproduction, debugging, focused fixes, regression checks |
+| Frontend | React, TypeScript, JavaScript, responsive interfaces |
+| Backend and integrations | Python, FastAPI, REST APIs, JSON, Supabase/PostgreSQL |
+| Internal tools | Scheduling, dashboards, forms, workflow automation |
+| Quality and maintenance | Manual QA, Git/GitHub, CI-oriented verification, documentation |
 
----
+I work from a defined scope, agree acceptance criteria, preserve functioning features and document the result and remaining risks.
 
-## Current freelance focus
+## Selected projects
 
-Available for **100% remote freelance and contract work with flexible scheduling**, especially for:
+| Project | Engineering focus | Evidence and status |
+| --- | --- | --- |
+| I Rapaci di Eddy | Responsive multi-page website, navigation, galleries | [Public website](https://irapacidieddy.com/) · [Case study](case-studies/README.md#responsive-website) |
+| Business management system | Operational planning, calendars, availability, training workflows; Python/FastAPI | Private/internal system · [Case study](case-studies/README.md#business-management-system) |
+| Productivity application | React/TypeScript, user-scoped data, calendars, shift and finance flows, mobile layer | Private application · [Case study](case-studies/README.md#productivity-application) |
+| AI fitness and planning | Workout and meal workflows, assistant interface, cloud-backed data | Private prototype; no public demo claimed |
+| Adaptive learning platform | Multilingual learning, guided labs, tutor architecture, testing and privacy controls | Private commercial development; not presented as launched |
+| 3D life simulation | Unity/C#, interaction systems, traffic, persistence and performance | Private long-term development; no public build claimed |
 
-- Bug fixing and maintenance on existing web applications
-- React / TypeScript feature development
-- Python / FastAPI backend work
-- REST API and JSON integrations
-- Supabase / PostgreSQL data flows
-- Authentication and authorization debugging
-- Responsive and mobile usability improvements
-- Internal tools and business workflow automation
-- Manual QA and regression testing
-- Security-minded web application review
-- Focused fixed-scope development and maintenance work
+Private products and customer/internal systems are described at a high level. Source code, real user records, operational screenshots and unapproved assets are not needed to evaluate this portfolio. Illustrative examples are explicitly identified; a working public demo is only claimed when one is available.
 
----
+## Technology
 
-## Selected engineering work
+- Frontend: React, TypeScript, JavaScript, HTML, CSS, Vite, Capacitor.
+- Backend and data: Python, FastAPI, REST APIs, JSON, SQL, Supabase, PostgreSQL.
+- Engineering: Git/GitHub, GitHub Actions, regression testing, PowerShell and Linux terminal workflows.
+- Additional project areas: Unity/C#, AI-oriented product architecture, authentication and authorization, security-minded development.
 
-### Adaptive Learning Platform
+I am developing my cybersecurity skills through authorized learning and practice. I do not present myself as a certified penetration tester or claim a completed engineering degree.
 
-Private commercial learning-platform engineering with a structured multi-module curriculum, multilingual content, guided labs, review flows, tutor-oriented architecture, privacy controls, AI/RAG modules and extensive automated QA.
+## Availability and contact
 
-**Engineering areas:**
-- HTML, CSS and JavaScript ES modules
-- Supabase Auth / PostgreSQL / Row Level Security
-- Edge Functions
-- Node.js testing
-- Browser-oriented regression checks
-- GitHub Actions / CI
-- Preview and release workflows
-- Privacy-by-design and authorization gates
+Remote freelance or contract engagements, including focused feature delivery, bug fixes, integrations and ongoing maintenance. Flexible scheduling.
 
-**Status:** Private commercial product development under the Ninth Slate brand.
-
----
-
-### Productivity Web Application
-
-Responsive productivity application with cloud-backed user data and cross-platform mobile support.
-
-**Main features:**
-- Reminders and deadlines
-- Notes and appointments
-- Calendar organization
-- Shift management
-- Personal finance workflows
-- Responsive dashboard
-- Account-specific data flows
-- Capacitor mobile layer
-- Local notifications
-
-**Technologies:** React, TypeScript, Supabase, PostgreSQL, Vite, Capacitor.
-
-**Status:** Private product development under the Ninth Slate brand.
-
----
-
-### Business Management System
-
-Private Python / FastAPI browser-based system developed to replace scattered manual processes with structured operational workflows.
-
-**Areas developed:**
-- Operational dashboards
-- Daily planning and scheduling
-- Staff availability workflows
-- Training and qualification monitoring
-- Calendar-based processes
-- Internal forms and structured data
-- Multi-device browser access
-- Production-oriented maintenance
-
-**Technologies:** Python, FastAPI, HTML, CSS, JavaScript, structured data and REST-style flows.
-
-**Status:** Private/internal system. Sensitive operational details are intentionally omitted.
-
----
-
-### AI Fitness & Planning Application
-
-Private application combining workout and meal planning with an AI-oriented assistant experience.
-
-**Areas developed:**
-- Multiple workout plans
-- Editable exercises
-- Workout diary
-- Multiple meal plans
-- Assistant interface
-- Cross-device conversation synchronization
-- Action-decision synchronization
-- Responsive mobile-first UX
-- Cloud-backed user data
-
-**Technologies:** React, TypeScript, Supabase and Vite.
-
-**Status:** Private product prototype under the Ninth Slate brand.
-
----
-
-### 3D Life Simulation
-
-Large private Unity/C# 3D life-simulation project for Windows and Android.
-
-**Engineering areas:**
-- 3D world and environment systems
-- Character identity and persistence
-- Save / resume workflows
-- Buildings and interactive interiors
-- NPC and interaction systems
-- Vehicle and traffic systems
-- Mobile controls and Android builds
-- Windows builds
-- Performance and visibility optimization
-- Iterative QA across large gameplay systems
-
-**Technologies:** Unity, C#, Git/GitHub, Windows and Android build workflows.
-
-**Status:** Private long-term interactive product development under Ninth Slate.
-
----
-
-### I Rapaci di Eddy — Responsive Website
-
-A responsive multi-page website developed for a real-world showcase use case, with a focus on clear navigation, visual presentation and mobile usability.
-
-**Main features:**
-- Responsive layout
-- Multi-page structure
-- Mobile-friendly navigation
-- Image galleries and content sections
-- Front-end implementation
-- Production deployment
-
-**Technologies:** HTML, CSS, JavaScript, Responsive Design.
-
-**Live website:** https://irapacidieddy.com/
-
----
-
-## Skills
-
-### Web & product development
-- React
-- TypeScript
-- JavaScript
-- HTML / CSS
-- Responsive UI
-- Vite
-- Capacitor
-- Web application development
-- Product-oriented feature development
-
-### Backend & data
-- Python
-- FastAPI
-- REST APIs
-- JSON
-- SQL
-- Supabase
-- PostgreSQL
-- Authentication / authorization flows
-- Row Level Security review
-
-### QA & engineering workflow
-- Git / GitHub
-- GitHub Actions / CI
-- Manual QA
-- Regression testing
-- Browser and mobile testing
-- Debugging existing codebases
-- Release-oriented verification
-- PowerShell and Linux terminal workflows
-
-### Security-minded development
-- OWASP-oriented review
-- Access-control and IDOR-oriented testing in authorized environments
-- Supabase RLS review
-- Auth/session flow analysis
-- Privacy and authorization-aware application design
-
-### Additional experience
-- Unity
-- C#
-- Android build workflows
-- AI/RAG product architecture and evaluation concepts
-
----
-
-## Availability
-
-Available for **100% remote, part-time / flexible freelance and contract work**.
-
-Best fit:
-- Small and medium bug fixes
-- Feature implementation
-- Existing web-app maintenance
-- API / database integrations
-- Internal business tools
-- Responsive/mobile improvements
-- QA and regression testing
-- Security-minded application review
-- Fixed-scope development work
-- Ongoing maintenance with flexible scheduling
-
----
-
-## Contact
-
-- Email: nicolarigoni1993@gmail.com
-- LinkedIn: https://www.linkedin.com/in/nicola-rigoni-b9443a367
-- GitHub: https://github.com/nicolarigoni1993-cloud
+- Email: [nicolarigoni1993@gmail.com](mailto:nicolarigoni1993@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/nicola-rigoni-b9443a367)
+- [GitHub](https://github.com/nicolarigoni1993-cloud)
