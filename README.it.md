@@ -18,7 +18,7 @@ Definisco il perimetro e i criteri di accettazione, preservo le funzionalità es
 
 ## Progetti selezionati
 
-I link di Gestionale Porto e Remember aprono simulazioni con dati fittizi.
+[Apri Ninth Slate con tutti gli otto progetti](https://ninthslate.it/products.html). Le schede di Gestionale Porto e Remember includono simulazioni interattive con dati fittizi. [Vai alla demo dei turni](https://ninthslate.it/products.html#gestionale-porto) · [Vai alla demo dei promemoria](https://ninthslate.it/products.html#remember).
 
 | Progetto | Ambito tecnico | Evidenza e stato |
 | --- | --- | --- |
