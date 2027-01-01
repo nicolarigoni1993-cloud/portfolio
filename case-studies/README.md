@@ -10,36 +10,50 @@ These case studies distinguish visible evidence, documented implementation areas
 
 **Problem:** present an organization's activities, visual content and contact information in a clear, navigable website.
 
-**Solution:** a multi-page HTML/CSS/JavaScript website with responsive layouts, navigation, galleries and content sections.
+**Solution:** a multi-page HTML, CSS, JavaScript website with responsive layouts, navigation, galleries and content sections.
 
 **Evidence:** the public site provides an inspectable result. Source access and a fresh cross-browser, accessibility and performance audit are not claimed here.
 
 **Acceptance criteria for future maintenance:** navigation works on desktop and mobile; important content remains readable; media loads without obstructing navigation; contact paths are clear. Results should be measured and recorded before making performance claims.
 
+**Reported stack** · Frontend — HTML, CSS, JavaScript. Source code unverified.
+
+**Proposed walkthrough** · From the home page, find the gallery, visit the video section and return to contact information. Repeat on a phone. Record navigation failures and overflowing media. This check is pending.
+
+[Home](../site-home.png) · [Breeding](../site-breeding.png) · [Video](../site-video.png)
+
 ## Business management system
 
-**Problem:** consolidate fragmented operational planning into a browser-based workflow for scheduling, availability, training and qualification monitoring.
+**Gestionale Porto** · [Try the demo](https://ninthslate.it/en/products.html#gestionale-porto)
 
-**Solution:** Python/FastAPI backend, rendered web interfaces, structured data and calendar-oriented processes. Dashboards and internal forms support daily operations.
+A planner needs coverage from 14:00 to 18:00. Checking time alone could assign the shift to an unqualified team. The demo checks both availability and qualifications and explains why a choice fails.
 
-**Evidence:** private/internal project. This is a documented engineering summary, not a public runtime demonstration. No employer or operational records are disclosed.
+**Reported application stack** · Frontend — HTML, CSS, JavaScript · Backend — Python, FastAPI, Jinja2 · Data — JSON.
 
-**Illustrative workflow (not a screenshot):** choose a date → review synthetic availability → assign a fictional resource → validate the result → review the daily plan.
+**Try it** · Select each team in turn. Only B meets both requirements.
 
-**Verification plan:** create isolated fictional records; exercise create/edit/filter flows, calendar boundaries and conflicting assignments; check authorization and persistence; record expected vs actual results. Do not connect a public demonstration to operational data.
+**Observed on 1 January 2027** · English and Italian demos with fictional data. Screenshots show the Italian interface.
+
+- [A · No coverage from 16:00 to 18:00](images/porto-a.jpg)
+- [C · Available but unqualified](images/porto-c.jpg)
+- [B · All four hours covered](images/porto-b.jpg)
+
+**Pending in the private app** · Shift conflicts, access control and saved assignments.
 
 ## Productivity application
 
-**Problem:** bring reminders, notes, events, shift organization and personal finance into a coherent responsive application.
+**Remember** · [Try the demo](https://ninthslate.it/en/products.html#remember)
 
-**Solution:** React/TypeScript with Vite, local persistence helpers, Supabase-backed application components and a Capacitor mobile layer. The private implementation includes user-scoped storage utilities and notification-related modules.
+A meeting shortly after midnight may need a reminder the evening before. The demo subtracts the lead time and displays the reminder day so that the time is unambiguous.
 
-**Evidence:** private implementation and previously documented product scope. Runtime account isolation, device notification behavior and production readiness require dedicated verification. No personal records are shown.
+**Verified application repository stack** · Frontend — React, TypeScript · Build — Vite · Backend and data — Supabase · Mobile — Capacitor.
 
-**Illustrative workflow (not a screenshot):** add a fictional event → consult a calendar → record a synthetic shift → inspect a summary → verify persistence.
+**Try it** · Keep the lead time at 30 minutes and move the meeting from 09:30 to 00:15.
 
-**Verification plan:** check create/edit/delete workflows, date boundaries, totals, reload behavior, account isolation and mobile layout in an isolated environment. Record screenshots with synthetic data only.
+**Observed on 1 January 2027** · English and Italian demos with fictional data. Screenshots show the Italian interface.
 
-## Evidence standard
+- [09:30 → 09:00 on the same day](images/remember-day.jpg)
+- [00:15 → 23:45 on the previous day](images/remember-night.jpg)
 
-Every future public demo must use invented data, be isolated from production, and avoid credentials, personal information and unlicensed assets. Label a prototype as a prototype and separate planned tests from executed tests. Private code can remain private while public case studies describe the problem, architecture and test approach.
+**Pending in the private app** · Device notifications, daylight saving transitions and account isolation. The demo sends no notifications.
+

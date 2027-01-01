@@ -18,14 +18,18 @@ I work from a defined scope, agree acceptance criteria, preserve functioning fea
 
 ## Selected projects
 
+Gestionale Porto and Remember link to simulations with fictional data.
+
 | Project | Engineering focus | Evidence and status |
 | --- | --- | --- |
+| [Ninth Slate](https://ninthslate.it/en/products.html) | Bilingual portfolio and two interactive demos | Public website |
+| Hacking Academy | Personal learning and tutoring | Private workspace separate from Academy Learning |
 | I Rapaci di Eddy | Responsive multi-page website, navigation, galleries | [Public website](https://irapacidieddy.com/) · [Case study](case-studies/README.md#responsive-website) |
-| Business management system | Operational planning, calendars, availability, training workflows; Python/FastAPI | Private/internal system · [Case study](case-studies/README.md#business-management-system) |
-| Productivity application | React/TypeScript, user-scoped data, calendars, shift and finance flows, mobile layer | Private application · [Case study](case-studies/README.md#productivity-application) |
-| AI fitness and planning | Workout and meal workflows, assistant interface, cloud-backed data | Private prototype; no public demo claimed |
-| Adaptive learning platform | Multilingual learning, guided labs, tutor architecture, testing and privacy controls | Private commercial development; not presented as launched |
-| 3D life simulation | Unity/C#, interaction systems, traffic, persistence and performance | Private long-term development; no public build claimed |
+| [Gestionale Porto](https://ninthslate.it/en/products.html#gestionale-porto) | Operational planning, calendars, availability, training workflows; Python/FastAPI | Private/internal system · [Case study](case-studies/README.md#business-management-system) |
+| [Remember](https://ninthslate.it/en/products.html#remember) | React/TypeScript, user-scoped data, calendars, shift and finance flows, mobile layer | Private application · [Case study](case-studies/README.md#productivity-application) |
+| Fitness AI App | Workout and meal workflows, assistant interface, cloud-backed data | Private prototype; no public demo claimed |
+| Academy Learning | Multilingual learning, guided labs, tutor architecture, testing and privacy controls | Private commercial development; not presented as launched |
+| Valleverde | Unity/C#, interaction systems, traffic, persistence and performance | Private long-term development; no public build claimed |
 
 Private products and customer/internal systems are described at a high level. Source code, real user records, operational screenshots and unapproved assets are not needed to evaluate this portfolio. Illustrative examples are explicitly identified; a working public demo is only claimed when one is available.
 

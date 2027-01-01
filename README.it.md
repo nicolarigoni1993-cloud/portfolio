@@ -18,14 +18,18 @@ Definisco il perimetro e i criteri di accettazione, preservo le funzionalità es
 
 ## Progetti selezionati
 
+I link di Gestionale Porto e Remember aprono simulazioni con dati fittizi.
+
 | Progetto | Ambito tecnico | Evidenza e stato |
 | --- | --- | --- |
+| [Ninth Slate](https://ninthslate.it/products.html) | Portfolio IT/EN e due demo interattive | Sito pubblico |
+| Hacking Academy | Formazione personale e tutoraggio | Laboratorio privato, separato da Academy Learning |
 | I Rapaci di Eddy | Sito multipagina responsive, navigazione e gallerie | [Sito pubblico](https://irapacidieddy.com/) · [Caso studio](case-studies/README.it.md#sito-web-responsive) |
-| Gestionale aziendale | Pianificazione, calendari, disponibilità e formazione; Python/FastAPI | Sistema privato/interno · [Caso studio](case-studies/README.it.md#gestionale-aziendale) |
-| Applicazione di produttività | React/TypeScript, dati per utente, calendari, turni, finanza, mobile | Applicazione privata · [Caso studio](case-studies/README.it.md#applicazione-di-produttività) |
-| Applicazione fitness e AI | Allenamento, alimentazione, interfaccia assistente e dati cloud | Prototipo privato; nessuna demo pubblica dichiarata |
-| Piattaforma di apprendimento adattivo | Multilingua, laboratori, tutor, test e privacy | Prodotto commerciale in sviluppo, non presentato come lanciato |
-| Simulazione di vita 3D | Unity/C#, interazioni, traffico, persistenza e prestazioni | Sviluppo privato di lungo periodo; nessuna build pubblica dichiarata |
+| [Gestionale Porto](https://ninthslate.it/products.html#gestionale-porto) | Pianificazione, calendari, disponibilità e formazione; Python/FastAPI | Sistema privato/interno · [Caso studio](case-studies/README.it.md#gestionale-aziendale) |
+| [Remember](https://ninthslate.it/products.html#remember) | React/TypeScript, dati per utente, calendari, turni, finanza, mobile | Applicazione privata · [Caso studio](case-studies/README.it.md#applicazione-di-produttività) |
+| Fitness AI App | Allenamento, alimentazione, interfaccia assistente e dati cloud | Prototipo privato; nessuna demo pubblica dichiarata |
+| Academy Learning | Multilingua, laboratori, tutor, test e privacy | Prodotto commerciale in sviluppo, non presentato come lanciato |
+| Valleverde | Unity/C#, interazioni, traffico, persistenza e prestazioni | Sviluppo privato di lungo periodo; nessuna build pubblica dichiarata |
 
 I progetti riservati sono descritti ad alto livello. Non vengono utilizzati sorgenti privati, dati personali, schermate operative o asset non autorizzati come prove pubbliche. Gli esempi illustrativi sono identificati come tali.
 
